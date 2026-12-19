@@ -1,0 +1,19 @@
+{
+  "name": "ricorsolampo",
+  "version": "1.0.0",
+  "description": "Appeal an Italian traffic fine: deadline, Prefetto or Giudice di pace, grounds, appeal pack.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@ricorsolampo.com"
+  },
+  "homepage": "https://ricorsolampo.com/agents",
+  "privacyPolicyUrl": "https://ricorsolampo.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/ricorsolampo-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "ricorsolampo",
+    "appeal-italian-traffic-fine"
+  ]
+}

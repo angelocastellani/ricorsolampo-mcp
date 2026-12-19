@@ -1,0 +1,11 @@
+{
+  "name": "ricorsolampo",
+  "version": "1.0.0",
+  "description": "Appeal an Italian traffic fine: deadline, Prefetto or Giudice di pace, grounds, appeal pack.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "ricorsolampo": {
+      "httpUrl": "https://ricorsolampo.com/mcp?src=gemini"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ricorsolampo": {
+      "type": "http",
+      "url": "https://ricorsolampo.com/mcp?src=plugin"
+    }
+  }
+}
